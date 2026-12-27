@@ -203,7 +203,7 @@ function App() {
             className="rounded-sm p-1 text-slate-500 hover:text-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:text-slate-400 dark:hover:text-slate-200"
           >
             <svg className="h-5 w-5 fill-current" aria-hidden="true">
-              <use href="/icons.svg#github-icon" />
+              <use href={`${import.meta.env.BASE_URL}icons.svg#github-icon`} />
             </svg>
           </a>
           <button
